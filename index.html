@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aufgaben</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="taskForm">
+        <label for="taskText">Aufgabenbeschreibung:
+            <input id="taskText" type="text">
+        </label>
+        
+
+        <label for="date">Fälligkeitsdatum:
+            <input id="date" type="date">
+        </label>
+        
+
+        <label for="priority">Priorität: 
+            <select name="priority" id="priority">
+                <option value="heigh">hoch</option>
+                <option value="middle">mittel</option>
+                <option value="low">niedrig</option>
+            </select>
+        </label>
+
+        <button type="submit">Speichern</button>
+    </form>
+
+    <p id="statusMessage"></p>
+    
+    <ul id="taskList"></ul>
+
+
+    <script src="main.js"></script>
+</body>
+</html>

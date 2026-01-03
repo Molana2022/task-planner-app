@@ -1,0 +1,30 @@
+#tasksForm {
+    width: 800px;
+    padding: 50px;
+}
+
+label {
+    display: block;
+    padding-top: 15px;
+    font-size: 17px;
+}
+
+button {
+    display: block;
+    background-color: brown;
+    color: aliceblue;
+    margin-top: 20px;
+    padding: 5px;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+.loading {
+    color: gray;
+}
